@@ -11,6 +11,7 @@ service SalesService @(path:'/sales') {
 // f4 help for currency
     entity Currencies as projection on common.Currencies {
         key code,
-        name
+        name,
+        symbol
     }
 }

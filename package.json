@@ -19,5 +19,15 @@
   ],
   "sapux": [
     "app/sskcapproj1"
-  ]
+  ],
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      }
+    }
+  }
 }

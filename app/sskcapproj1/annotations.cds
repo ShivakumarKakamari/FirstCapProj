@@ -134,7 +134,7 @@ annotate service.SalesOrderItems with @(
 annotate service.SalesOrders with {
     customer @(
         Common.Text : customer.firstName,
-        Common.TextArrangement : #TextFirst,
+        Common.TextArrangement : #TextOnly,
         Common.ValueList : {
             $Type : 'Common.ValueListType',
             CollectionPath : 'Customers',
@@ -189,7 +189,7 @@ annotate service.SalesOrders with {
 annotate service.SalesOrderItems with {
     product @(
         Common.Text : product.name,
-        Common.TextArrangement : #TextFirst,
+        Common.TextArrangement : #TextOnly,
         Common.ValueList : {
             $Type : 'Common.ValueListType',
             CollectionPath : 'Products',
