@@ -11,7 +11,10 @@
   },
   "scripts": {
     "start": "cds-serve",
-    "watch-sskcapproj1": "cds watch --open ssk.sskcapproj1/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "watch-sskcapproj1": "cds watch --open ssk.sskcapproj1/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "lint": "eslint srv test && npm run lint --workspace sskcapproj1",
+    "test": "node --test test/*.test.js",
+    "build:ui": "npm run build --workspace sskcapproj1"
   },
   "private": true,
   "workspaces": [
