@@ -1,0 +1,35 @@
+### read Products
+GET http://localhost:4004/sales/Products
+
+### Create Products
+POST http://localhost:4004/sales/Products
+Content-Type: application/json
+
+{
+"ID": "P101",
+"name": "Raw product",
+"description": "Description",
+"price": 100,
+"stock": 10,
+"currency_code": "USD" 
+}
+
+### Create Customers
+POST http://localhost:4004/sales/Customers
+Content-Type: application/json
+
+{
+"ID": "C101",
+"firstName": "John",
+"lastName": "Doe",
+"email": "john.doe@example.com",
+"phone": "123-456-7890",
+"address": "123 Main St",
+"createdAt": "2023-01-01T00:00:00Z",
+"createdBy": "user",
+"modifiedAt": "2023-01-01T00:00:00Z",
+"modifiedBy": "user"
+}
+
+### Read Customers
+GET http://localhost:4004/sales/Customers

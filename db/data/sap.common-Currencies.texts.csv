@@ -1,0 +1,23 @@
+code,locale,name,descr
+USD,en,US Dollar,United States Dollar
+USD,de,US-Dollar,Vereinigte Staaten Dollar
+USD,hi,यूएस डॉलर,संयुक्त राज्य डॉलर
+INR,en,Indian Rupee,Indian Rupee
+INR,de,Indische Rupie,Indische Rupie
+INR,hi,भारतीय रुपया,भारतीय रुपया
+EUR,en,Euro,European Union Euro
+EUR,de,Euro,Europäische Union Euro
+EUR,hi,यूरो,यूरोपीय संघ यूरो
+GBP,en,British Pound,British Pound Sterling
+GBP,de,Britisches Pfund,Britisches Pfund Sterling
+GBP,hi,ब्रिटिश पाउंड,ब्रिटिश पाउंड स्टर्लिंग
+JPY,en,Japanese Yen,Japanese Yen
+JPY,de,Japanischer Yen,Japanischer Yen
+JPY,hi,जापानी येन,जापानी येन
+AUD,en,Australian Dollar,Australian Dollar
+AUD,de,Australischer Dollar,Australischer Dollar
+AUD,hi,ऑस्ट्रेलियाई डॉलर,ऑस्ट्रेलियाई डॉलर
+SGD,en,Singapore Dollar,Singapore Dollar
+SGD,de,Singapur-Dollar,Singapur-Dollar
+SGD,hi,सिंगापुर डॉलर,सिंगापुर डॉलर
+
