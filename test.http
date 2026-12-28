@@ -1,12 +1,13 @@
 ### read Products
 GET http://localhost:4004/sales/Products
+Authorization: Basic alice:alice
 
 ### Create Products
 POST http://localhost:4004/sales/Products
+Authorization: Basic alice:alice
 Content-Type: application/json
 
 {
-"ID": "P101",
 "name": "Raw product",
 "description": "Description",
 "price": 100,
@@ -16,10 +17,10 @@ Content-Type: application/json
 
 ### Create Customers
 POST http://localhost:4004/sales/Customers
+Authorization: Basic alice:alice
 Content-Type: application/json
 
 {
-"ID": "C101",
 "firstName": "John",
 "lastName": "Doe",
 "email": "john.doe@example.com",
@@ -33,3 +34,31 @@ Content-Type: application/json
 
 ### Read Customers
 GET http://localhost:4004/sales/Customers
+Authorization: Basic alice:alice
+
+### Read orders as bob: only his own
+GET http://localhost:4004/sales/SalesOrders?$expand=items
+Authorization: Basic bob:bob
+
+### Key figures (unbound function)
+GET http://localhost:4004/sales/orderKpis()
+Authorization: Basic alice:alice
+
+### Approve a submitted order (bound action)
+POST http://localhost:4004/sales/SalesOrders(ID=33333333-3333-3333-3333-333333333020,IsActiveEntity=true)/SalesService.approve
+Authorization: Basic alice:alice
+Content-Type: application/json
+If-Match: *
+
+{}
+
+### Revenue by category
+GET http://localhost:4004/analytics/SalesFacts?$apply=groupby((category),aggregate(revenue))
+Authorization: Basic carol:carol
+
+### Price on a past date (time-dependent data)
+GET http://localhost:4004/catalog/Prices?sap-valid-at=2026-03-01T00:00:00Z
+Authorization: Basic bob:bob
+
+### Public REST API, no login
+GET http://localhost:4004/rest/shop/Products

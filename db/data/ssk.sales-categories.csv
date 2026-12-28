@@ -1,0 +1,10 @@
+ID,name,parent_ID
+1,Hardware,
+2,Accessories,
+11,Laptops,1
+12,Monitors,1
+13,Servers,1
+21,Input Devices,2
+22,Audio,2
+211,Keyboards,21
+212,Mice,21

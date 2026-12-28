@@ -1,5 +1,9 @@
-ID,name,description,price,stock,currency_code
-11111111-1111-1111-1111-111111111101,Enterprise Laptop Pro,16-inch high-performance laptop for developers,1499.99,50,USD
-11111111-1111-1111-1111-111111111102,Wireless Ergonomic Mouse,Bluetooth mouse with programmable buttons,79.50,200,USD
-11111111-1111-1111-1111-111111111103,27-Inch 4K Monitor,IPS UHD monitor with USB-C power delivery,450.00,75,USD
-11111111-1111-1111-1111-111111111104,Mechanical Keyboard,Tactile switches with RGB backlight,120.00,120,USD
+ID,name,description,price,stock,currency_code,minStock,category_ID,supplier_ID
+11111111-1111-1111-1111-111111111101,Enterprise Laptop Pro,16-inch high-performance laptop for developers,1499.99,50,USD,20,11,55555555-5555-5555-5555-555555555001
+11111111-1111-1111-1111-111111111102,Wireless Ergonomic Mouse,Bluetooth mouse with programmable buttons,79.50,200,USD,20,212,55555555-5555-5555-5555-555555555002
+11111111-1111-1111-1111-111111111103,27-Inch 4K Monitor,IPS UHD monitor with USB-C power delivery,450.00,75,USD,20,12,55555555-5555-5555-5555-555555555003
+11111111-1111-1111-1111-111111111104,Mechanical Keyboard,Tactile switches with RGB backlight,120.00,120,USD,20,211,55555555-5555-5555-5555-555555555002
+11111111-1111-1111-1111-111111111105,Ultralight Laptop 13,13-inch laptop under 1 kg,1099.00,15,USD,20,11,55555555-5555-5555-5555-555555555001
+11111111-1111-1111-1111-111111111106,Noise-Cancelling Headset,Wireless headset for calls,189.00,60,USD,20,22,55555555-5555-5555-5555-555555555003
+11111111-1111-1111-1111-111111111107,Rack Server 2U,Dual-socket server with redundant power,4200.00,0,USD,20,13,55555555-5555-5555-5555-555555555001
+11111111-1111-1111-1111-111111111108,34-Inch Curved Monitor,Ultrawide monitor for multitasking,799.00,12,USD,20,12,55555555-5555-5555-5555-555555555003

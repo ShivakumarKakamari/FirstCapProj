@@ -49,7 +49,8 @@
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
-        "sap.fe.templates": {}
+        "sap.fe.templates": {},
+        "sap.f": {}
       }
     },
     "contentDensities": {
@@ -81,22 +82,37 @@
       "css": []
     },
     "routing": {
-      "config": {},
+      "config": {
+        "routerClass": "sap.f.routing.Router",
+        "flexibleColumnLayout": {
+          "defaultTwoColumnLayoutType": "TwoColumnsMidExpanded",
+          "defaultThreeColumnLayoutType": "ThreeColumnsMidExpanded"
+        }
+      },
       "routes": [
         {
           "pattern": ":?query:",
           "name": "SalesOrdersList",
-          "target": "SalesOrdersList"
+          "target": [
+            "SalesOrdersList"
+          ]
         },
         {
           "pattern": "SalesOrders({key}):?query:",
           "name": "SalesOrdersObjectPage",
-          "target": "SalesOrdersObjectPage"
+          "target": [
+            "SalesOrdersList",
+            "SalesOrdersObjectPage"
+          ]
         },
         {
           "pattern": "SalesOrders({key})/items({key2}):?query:",
           "name": "SalesOrderItemsObjectPage",
-          "target": "SalesOrderItemsObjectPage"
+          "target": [
+            "SalesOrdersList",
+            "SalesOrdersObjectPage",
+            "SalesOrderItemsObjectPage"
+          ]
         }
       ],
       "targets": {
@@ -121,9 +137,29 @@
                     "type": "ResponsiveTable"
                   }
                 }
+              },
+              "initialLoad": "Enabled",
+              "views": {
+                "showCounts": true,
+                "paths": [
+                  {
+                    "key": "all",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#all"
+                  },
+                  {
+                    "key": "open",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#open"
+                  },
+                  {
+                    "key": "toApprove",
+                    "annotationPath": "com.sap.vocabularies.UI.v1.SelectionPresentationVariant#toApprove"
+                  }
+                ]
               }
             }
-          }
+          },
+          "controlAggregation": "beginColumnPages",
+          "contextPattern": ""
         },
         "SalesOrdersObjectPage": {
           "type": "Component",
@@ -139,9 +175,44 @@
                     "route": "SalesOrderItemsObjectPage"
                   }
                 }
+              },
+              "controlConfiguration": {
+                "items/@com.sap.vocabularies.UI.v1.LineItem": {
+                  "tableSettings": {
+                    "type": "ResponsiveTable",
+                    "creationMode": {
+                      "name": "Inline"
+                    }
+                  }
+                }
+              },
+              "content": {
+                "header": {
+                  "actions": {
+                    "emailOrder": {
+                      "press": "ssk.sskcapproj1.ext.OrderExtension.emailOrder",
+                      "text": "{i18n>emailOrder}",
+                      "visible": true
+                    }
+                  }
+                },
+                "body": {
+                  "sections": {
+                    "StatusHistory": {
+                      "template": "ssk.sskcapproj1.ext.StatusHistory",
+                      "title": "{i18n>statusHistory}",
+                      "position": {
+                        "placement": "After",
+                        "anchor": "Items"
+                      }
+                    }
+                  }
+                }
               }
             }
-          }
+          },
+          "controlAggregation": "midColumnPages",
+          "contextPattern": "/SalesOrders({key})"
         },
         "SalesOrderItemsObjectPage": {
           "type": "Component",
@@ -152,9 +223,17 @@
               "editableHeaderContent": false,
               "contextPath": "/SalesOrders/items"
             }
-          }
+          },
+          "controlAggregation": "endColumnPages",
+          "contextPattern": "/SalesOrders({key})/items({key2})"
         }
       }
+    },
+    "rootView": {
+      "viewName": "sap.fe.templates.RootContainer.view.Fcl",
+      "type": "XML",
+      "async": true,
+      "id": "appRootView"
     }
   },
   "sap.fiori": {

@@ -1,0 +1,15 @@
+code,locale,name
+O,de,Offen
+S,de,Eingereicht
+H,de,Angehalten
+A,de,Genehmigt
+D,de,Versendet
+R,de,Abgelehnt
+X,de,Storniert
+O,hi,खुला
+S,hi,प्रस्तुत
+H,hi,रोका गया
+A,hi,स्वीकृत
+D,hi,भेजा गया
+R,hi,अस्वीकृत
+X,hi,रद्द

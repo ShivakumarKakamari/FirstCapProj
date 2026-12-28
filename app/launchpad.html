@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Launchpad</title>
+    <!-- Local launchpad for development: one tile per app -->
+    <script>
+        const tile = (id, title, subtitle, icon, component, url) => ({
+            id, tileType: "sap.ushell.ui.tile.StaticTile",
+            properties: { title, subtitle, icon: "sap-icon://" + icon, targetURL: "#" + id },
+            component, url
+        })
+        const apps = [
+            tile("Orders-manage", "Sales Orders", "Create and approve", "sales-order", "ssk.sskcapproj1", "/ssk.sskcapproj1"),
+            tile("Products-manage", "Products", "Catalog and reviews", "product", "ssk.products", "/ssk.products"),
+            tile("Sales-analyze", "Sales Analysis", "Revenue charts", "business-objects-experience", "ssk.analytics", "/ssk.analytics")
+        ]
+        window["sap-ushell-config"] = {
+            defaultRenderer: "fiori2",
+            applications: Object.fromEntries(apps.map(a => [a.id, {
+                title: a.properties.title, description: a.properties.subtitle, icon: a.properties.icon,
+                additionalInformation: "SAPUI5.Component=" + a.component,
+                applicationType: "URL", url: a.url
+            }]))
+        }
+    </script>
+    <script src="https://sapui5.hana.ondemand.com/1.154.1/test-resources/sap/ushell/bootstrap/sandbox.js"></script>
+    <script id="sap-ui-bootstrap" src="https://sapui5.hana.ondemand.com/1.154.1/resources/sap-ui-core.js"
+        data-sap-ui-libs="sap.m, sap.ushell, sap.fe.templates" data-sap-ui-theme="sap_horizon"
+        data-sap-ui-compat-version="edge" data-sap-ui-async="false" data-sap-ui-frame-options="allow"></script>
+    <script>sap.ui.getCore().attachInit(() => sap.ushell.Container.createRenderer(null, true).then(r => r.placeAt("content")))</script>
+</head>
+<body class="sapUiBody" id="content"></body>
+</html>

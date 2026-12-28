@@ -1,0 +1,8 @@
+code,name,criticality,progress
+O,Open,0,10
+S,Submitted,5,35
+H,On Hold,2,35
+A,Approved,3,70
+D,Shipped,3,100
+R,Rejected,1,0
+X,Cancelled,1,0

@@ -1,6 +1,9 @@
-ID,firstName,lastName,email,phone,address,createdAt,createdBy,modifiedAt,modifiedBy
-22222222-2222-2222-2222-222222222201,Aarav,Sharma,aarav.sharma@example.com,+91-9876543210,"12 MG Road, Bengaluru, KA",2026-12-01T09:00:00Z,admin,2026-12-01T09:00:00Z,admin
-22222222-2222-2222-2222-222222222202,Priya,Nair,priya.nair@example.com,+91-9823456789,"45 Koramangala 4th Block, Bengaluru, KA",2026-12-02T10:30:00Z,admin,2026-12-02T10:30:00Z,admin
-22222222-2222-2222-2222-222222222203,Rohan,Verma,rohan.verma@example.com,+91-9911223344,"88 Whitefield Main Rd, Bengaluru, KA",2026-12-03T11:15:00Z,admin,2026-12-03T11:15:00Z,admin
-22222222-2222-2222-2222-222222222204,Ananya,Iyer,ananya.iyer@example.com,+91-9740112233,"102 Indiranagar 100 Feet Rd, Bengaluru, KA",2026-12-04T14:20:00Z,admin,2026-12-04T14:20:00Z,admin
-22222222-2222-2222-2222-222222222205,Vikram,Reddy,vikram.reddy@example.com,+91-9611998877,"23 Jayanagar 4th T Block, Bengaluru, KA",2026-12-05T16:45:00Z,admin,2026-12-05T16:45:00Z,admin
+ID,firstName,lastName,email,phone,address,createdAt,createdBy,modifiedAt,modifiedBy,country_code,creditLimit
+22222222-2222-2222-2222-222222222201,Aarav,Sharma,aarav.sharma@example.com,+91-9876543210,"12 MG Road, Bengaluru, KA",2026-12-01T09:00:00Z,admin,2026-12-01T09:00:00Z,admin,IN,10000
+22222222-2222-2222-2222-222222222202,Priya,Nair,priya.nair@example.com,+91-9823456789,"45 Koramangala 4th Block, Bengaluru, KA",2026-12-02T10:30:00Z,admin,2026-12-02T10:30:00Z,admin,IN,5000
+22222222-2222-2222-2222-222222222203,Rohan,Verma,rohan.verma@example.com,+91-9911223344,"88 Whitefield Main Rd, Bengaluru, KA",2026-12-03T11:15:00Z,admin,2026-12-03T11:15:00Z,admin,IN,8000
+22222222-2222-2222-2222-222222222204,Ananya,Iyer,ananya.iyer@example.com,+91-9740112233,"102 Indiranagar 100 Feet Rd, Bengaluru, KA",2026-12-04T14:20:00Z,admin,2026-12-04T14:20:00Z,admin,IN,20000
+22222222-2222-2222-2222-222222222205,Vikram,Reddy,vikram.reddy@example.com,+91-9611998877,"23 Jayanagar 4th T Block, Bengaluru, KA",2026-12-05T16:45:00Z,admin,2026-12-05T16:45:00Z,admin,IN,3000
+22222222-2222-2222-2222-222222222206,Clara,Becker,clara.becker@example.com,+49-621-5550101,"Planken 14, Mannheim",2026-12-06T09:00:00Z,admin,2026-12-06T09:00:00Z,admin,DE,9000
+22222222-2222-2222-2222-222222222207,Jordan,Smith,jordan.smith@example.com,+1-415-5550102,"55 Market Street, San Francisco",2026-12-07T09:00:00Z,admin,2026-12-07T09:00:00Z,admin,US,15000
+22222222-2222-2222-2222-222222222208,Amelia,Clarke,amelia.clarke@example.com,+44-20-55500103,"9 Baker Street, London",2026-12-08T09:00:00Z,admin,2026-12-08T09:00:00Z,admin,GB,7000
